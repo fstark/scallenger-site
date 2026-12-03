@@ -1,8 +1,8 @@
 {
     "name": "Scallenger",
     "short_name": "Scallenger",
-    "description": "Chaque chose en son temps",
-    "lang": "fr",
+    "description": "A pass-the-phone timeline game: put events in order",
+    "lang": "en",
     "start_url": "./",
     "scope": "./",
     "display": "standalone",
